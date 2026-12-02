@@ -37,7 +37,7 @@ sont actuellement en développement.
 Chaque fois que vous estimez qu'une issue pourrait être une https://github.com/orgs/adoptium/projects/[good first issue], vous devriez l'étiqueter avec le label **`good first issue - candidate`**.
 Ce faisant, elle pourra être examinée et modifiée pour devenir une https://github.com/orgs/adoptium/projects/[good first issue].
 
-Sur GitHub, vous pouvez trouver https://github.com/issues?q=org%3AAdoptium+label%3A%22good+first+issue+-+candidate%22+is%3Aopen[une liste de toutes les issues étiquetées **`good first issue - candidate`**].
+Sur GitHub, vous pouvez trouver https://github.com/issues/search?q=org%3AAdoptium+label%3A%22good+first+issue%22+is%3Aopen+-archived%3Atrue[une liste de toutes les issues étiquetées **`good first issue - candidate`**].
 
 Toutes les issues étiquetées **`good first issue - candidate`** doivent être examinées et éventuellement remaniées pour devenir des issues étiquetées https://github.com/orgs/adoptium/projects/[good first issue].
 Les règles suivantes doivent être appliquées :
@@ -57,7 +57,7 @@ De plus, nous devons étiqueter toutes ces issues avec **`help wanted`** et **`H
 == Liens et Ressources
 
 - https://github.com/issues?q=org%3AAdoptium+label%3A%22good+first+issue%22+is%3Aopen[Liste de toutes les issues étiquetées **`good first issue`**]
-- https://github.com/issues?q=org%3AAdoptium+label%3A%22good+first+issue+-+candidate%22+is%3Aopen[Liste de toutes les issues étiquetées **`good first issue - candidate`**]
+- https://github.com/issues/search?q=org%3AAdoptium+label%3A%22good+first+issue%22+is%3Aopen+-archived%3Atrue[Liste de toutes les issues étiquetées **`good first issue - candidate`**]
 - https://gist.github.com/hendrikebbers/8e4dec9ddea5e2a420080d1314af025f[Version actuelle du modèle d'issue]
 - https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e[Version actuelle d'une section sur le « Support pour les premiers contributeurs » pour les fichiers contributing.md]
 - https://github.com/AdoptOpenJDK/IcedTea-Web/issues/706[Un exemple de **`good first issue`**]
