@@ -22,7 +22,7 @@ understand the workflows of forks and pull requests.
 
 You can find https://github.com/AdoptOpenJDK/IcedTea-Web/issues/706[an example of a **`good first issue`** in the IcedTea-Web repository].
 
-In GitHub you can find https://github.com/issues?q=org%3AAdoptium+label%3A%22good+first+issue%22+is%3Aopen[a list of all issues that are labeled by **`good first issue`**].
+In GitHub you can find https://github.com/issues/search?q=org%3AAdoptium+label%3A%22good+first+issue%22+is%3Aopen+-archived%3Atrue[a list of all issues that are labeled by **`good first issue`**].
 
 == Templates
 
