@@ -75,10 +75,10 @@ exports[`Tests for InstallTabs component > renders correctly 1`] = `
             <code
               class="install-row-cmd text-[12px] text-white/90 font-mono"
             >
-              winget install EclipseAdoptium.Temurin.25.JDK
+              winget install --exact --id EclipseAdoptium.Temurin.25.JDK
             </code>
             <button
-              aria-label="Copy: winget install EclipseAdoptium.Temurin.25.JDK"
+              aria-label="Copy: winget install --exact --id EclipseAdoptium.Temurin.25.JDK"
               class="install-copy shrink-0 text-[11px] font-semibold text-white/30 hover:text-white/70 transition-colors opacity-0 group-hover:opacity-100 ml-3"
             >
               Copy
@@ -99,10 +99,10 @@ exports[`Tests for InstallTabs component > renders correctly 1`] = `
             <code
               class="install-row-cmd text-[12px] text-white/90 font-mono"
             >
-              winget install EclipseAdoptium.Temurin.11.JDK
+              winget install --exact --id EclipseAdoptium.Temurin.11.JDK
             </code>
             <button
-              aria-label="Copy: winget install EclipseAdoptium.Temurin.11.JDK"
+              aria-label="Copy: winget install --exact --id EclipseAdoptium.Temurin.11.JDK"
               class="install-copy shrink-0 text-[11px] font-semibold text-white/30 hover:text-white/70 transition-colors opacity-0 group-hover:opacity-100 ml-3"
             >
               Copy
@@ -607,10 +607,10 @@ exports[`Tests for InstallTabs component > renders correctly for other 1`] = `
             <code
               class="install-row-cmd text-[12px] text-white/90 font-mono"
             >
-              winget install EclipseAdoptium.Temurin.25.JDK
+              winget install --exact --id EclipseAdoptium.Temurin.25.JDK
             </code>
             <button
-              aria-label="Copy: winget install EclipseAdoptium.Temurin.25.JDK"
+              aria-label="Copy: winget install --exact --id EclipseAdoptium.Temurin.25.JDK"
               class="install-copy shrink-0 text-[11px] font-semibold text-white/30 hover:text-white/70 transition-colors opacity-0 group-hover:opacity-100 ml-3"
             >
               Copy
@@ -631,10 +631,10 @@ exports[`Tests for InstallTabs component > renders correctly for other 1`] = `
             <code
               class="install-row-cmd text-[12px] text-white/90 font-mono"
             >
-              winget install EclipseAdoptium.Temurin.11.JDK
+              winget install --exact --id EclipseAdoptium.Temurin.11.JDK
             </code>
             <button
-              aria-label="Copy: winget install EclipseAdoptium.Temurin.11.JDK"
+              aria-label="Copy: winget install --exact --id EclipseAdoptium.Temurin.11.JDK"
               class="install-copy shrink-0 text-[11px] font-semibold text-white/30 hover:text-white/70 transition-colors opacity-0 group-hover:opacity-100 ml-3"
             >
               Copy
