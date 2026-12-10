@@ -51,7 +51,7 @@ Signed commits are not free, and we don't want to introduce a requirement that p
 - **Limited guarantee:** A signature shows which key made a commit. It doesn't show that the code is safe or that the author is trustworthy.
 - **Key lifecycle:** Key rotation, expiry, revocation, and lost keys all add overhead.
 - **Rebasing and amending:** These drop existing signatures unless the commits are re-signed.
-- **Consistency across repositories:** Adoptium has many repositories, including `temurin-build`, `aqa-tests`, `ci-jenkins-pipelines`, `infrastructure`, and the website. One policy may not fit all of them.
+- **Consistency across repositories:** Adoptium has many repositories, including `temurin-build`, `aqa-tests`, `ci-jenkins-pipelines`, `infrastructure`, and this site. One policy may not fit all of them.
 
 ## What options are on the table?
 
