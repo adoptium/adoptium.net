@@ -27,6 +27,12 @@ Git's author and committer fields can be set to anything, so on their own they d
 
 This fits alongside work we have already been doing to strengthen the Temurin supply chain, such as [reproducible verification builds](https://adoptium.net/docs/reproducible-builds/) and [SLSA compliance](https://adoptium.net/docs/slsa/).
 
+## Where are we today?
+
+Signed commits are not mandated in Adoptium repositories today, but many, and probably most, of our committers already sign their commits and use verified GitHub accounts. In practice, this proposal would mostly formalise something that a lot of the community already does, and make it consistent across repositories.
+
+We want to put numbers on this rather than rely on impressions, so one of our next steps is to measure how many recent commits in each repository already show as "Verified". That should also show which repositories and contributors would be most affected by a requirement.
+
 ## Which signing methods would be accepted?
 
 Our proposal is to accept **both SSH and GPG signatures**, and to leave the choice of method to each contributor. GitHub can verify either, so a commit signed with either method shows as "Verified".
