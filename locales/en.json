@@ -1,4 +1,7 @@
 {
+  "A11y": {
+    "skip-to-content": "Skip to main content"
+  },
   "HomePage": {
     "the-power": "The Power of Eclipse Temurin®",
     "download-temurin-for": "Download Temurin {defaultVersion} for {userOSName} {arch}",
