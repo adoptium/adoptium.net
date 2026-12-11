@@ -147,6 +147,8 @@ const MobileLink: React.FC<{
   onClick?: () => void;
 }> = ({ href, name, onClick, activePaths }) => {
   const t = useTranslations("NavBar");
+  const pathname = usePathname();
+  const isCurrentPage = Boolean(href) && pathname === href;
   const commonClasses = classNames(
     "-mx-3 block rounded-lg px-2.5 py-1.5 text-[16px] font-normal leading-6 text-white-900 hover:bg-white-50",
     href && activePaths.has(href) ? "text-rose-600" : "",
@@ -168,7 +170,12 @@ const MobileLink: React.FC<{
 
   if (href && href.startsWith("/") && !href.includes("#")) {
     return (
-      <Link href={href} className={commonClasses} onClick={onClick}>
+      <Link
+        href={href}
+        className={commonClasses}
+        onClick={onClick}
+        aria-current={isCurrentPage ? "page" : undefined}
+      >
         {t(name)}
       </Link>
     );
@@ -494,6 +501,7 @@ const NavBar = ({ locale }: { locale: string }) => {
                         ? "text-rose-600"
                         : "",
                     )}
+                    aria-current={pathname === item.href ? "page" : undefined}
                   >
                     {t(item.name)}
                   </Link>
