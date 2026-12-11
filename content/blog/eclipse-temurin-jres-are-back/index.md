@@ -37,7 +37,7 @@ remain useful today.
 
 Adoptium has a very loyal user community, and they were keen to let us know that even with
 knowledge of the `jlink` tool, the availability of general purpose
-[Eclipse Temurin](https://adoptium.net/releases.html) JREs directly from the Adoptium project
+[Eclipse Temurin](https://adoptium.net/temurin/releases/) JREs directly from the Adoptium project
 was highly valued. There are a number of use cases for reusable runtimes that just don't fit
 well with the jlink model for developers.
 
@@ -55,14 +55,14 @@ efforts to be able to create and maintain JREs for Java 17 onwards.
 ## Eclipse Temurin JREs are back
 
 Adoptium is a community-driven project. We are here for our users, and we succeed by the kind efforts
-of our [development community](https://adoptium.net/slack.html) supported by the
+of our [development community](https://adoptium.net/slack) supported by the
 [working group members](https://adoptium.net/members.html) and [sponsors](https://adoptium.net/sponsors.html).
 
 The earlier decision to stop creating JREs from Java 17 onwards has been reversed, and we will
 continue to publish JREs for as long as it remains technically feasible to do so.
 
 JREs for Eclipse Temurin 17 have been published via
-[adoptium.net](https://adoptium.net/releases.html?variant=openjdk17), the
+[adoptium.net](https://adoptium.net/temurin/releases/?version=17), the
 [project API](https://api.adoptium.net/v3/assets/feature_releases/17/ga?image_type=jre), and
 [Dockerhub](https://hub.docker.com/_/eclipse-temurin?tab=tags&page=1&name=jre).
 We continue to encourage feedback about how the project is operating, what we can do better,

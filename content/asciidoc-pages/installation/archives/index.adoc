@@ -41,7 +41,7 @@ link:/temurin/releases[releases page]. You can also verify downloads via
 the link:https://api.adoptium.net/q/swagger-ui/[Adoptium API].
 
 In addition to SHA-256 checksums, we provide GPG signatures for all binaries.
-See link:/docs/gpg-verification[Verifying GPG Signatures] for instructions on
+See link:/installation/gpg-verification[Verifying GPG Signatures] for instructions on
 how to verify the authenticity of your downloads using the Adoptium public key.
 
 == Linux
