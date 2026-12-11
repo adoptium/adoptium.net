@@ -70,11 +70,11 @@ const platforms: PlatformData[] = [
     entries: [
       {
         label: "Latest LTS",
-        command: `winget install EclipseAdoptium.Temurin.${LTS}.JDK`,
+        command: `winget install --exact --id EclipseAdoptium.Temurin.${LTS}.JDK`,
       },
       {
         label: "Java 11",
-        command: `winget install EclipseAdoptium.Temurin.11.JDK`,
+        command: `winget install --exact --id EclipseAdoptium.Temurin.11.JDK`,
       },
     ],
     docsUrl: "https://docs.microsoft.com/en-us/windows/package-manager/winget/",
