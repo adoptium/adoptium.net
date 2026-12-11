@@ -113,7 +113,7 @@ describe("Download trends controls", () => {
     controls.forEach((control) => expect(control).toBeDisabled());
 
     await act(async () => ready.resolve());
-    await screen.findByTestId("line-chart");
+    await screen.findAllByTestId("trends-empty-state");
     expect(container.firstElementChild).toBe(dashboard);
     expect(dashboard).toHaveAttribute("aria-busy", "false");
     expect(container.querySelectorAll(".h-\\[400px\\]")[0]).toBe(chartSlots[0]);
@@ -123,5 +123,25 @@ describe("Download trends controls", () => {
         expect(control).toBe(controls[index]);
         expect(control).toBeEnabled();
       });
+  });
+
+  it("shows a friendly empty state when the filters return no data", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => ({
+        ok: true,
+        json: async () => [],
+      })),
+    );
+    render(<DownloadTrendsPage />);
+    const emptyStates = await screen.findAllByTestId("trends-empty-state");
+    expect(emptyStates).toHaveLength(2);
+    expect(emptyStates[0]).toHaveTextContent(
+      "No data available for the selected filters.",
+    );
+    expect(emptyStates[0]).toHaveTextContent(
+      "JDK version filters do not include results from the Official Docker repository.",
+    );
+    expect(screen.queryByTestId("line-chart")).not.toBeInTheDocument();
   });
 });

@@ -243,6 +243,22 @@ function NativeSpinner() {
   );
 }
 
+function EmptyState({ message }: { message: string }) {
+  const t = useTranslations("ModernPages.stats");
+  return (
+    <div
+      data-testid="trends-empty-state"
+      className="flex h-full flex-col items-center justify-center gap-2 rounded-xl border border-dashed border-white/15 px-6 text-center"
+      role="status"
+    >
+      <p className="text-sm font-medium text-white">{message}</p>
+      <p className="max-w-md text-xs leading-relaxed text-grey">
+        {t("docker-note")}
+      </p>
+    </div>
+  );
+}
+
 interface FiltersBoxProps<T extends ArgsType | MonthlyArgsType> {
   argsObj: T;
   setArgsObj: React.Dispatch<React.SetStateAction<T>>;
@@ -508,6 +524,15 @@ const DownloadTrendsPage: React.FC = () => {
     >;
   }
 
+  // Some filter combinations (e.g. Docker source with a JDK version filter)
+  // legitimately return no data from the API. Show a friendly message
+  // instead of an empty chart.
+  const noDailyData =
+    (!series || series.data.every((value) => value === null)) &&
+    (!series2 || series2.data.every((value) => value === null));
+  const noMonthlyData =
+    !monthlyData || Object.keys(monthlyData).length === 0;
+
   return (
     <div
       className="mx-auto max-w-7xl space-y-6 px-6 py-8 sm:px-8"
@@ -517,6 +542,8 @@ const DownloadTrendsPage: React.FC = () => {
         <div className="h-[400px] min-w-0">
           {loading ? (
             <NativeSpinner />
+          ) : noDailyData ? (
+            <EmptyState message={t("no-data")} />
           ) : (
             <LineChart
               series={series && series2 ? createSeries(series, series2) : []}
@@ -563,6 +590,8 @@ const DownloadTrendsPage: React.FC = () => {
               className="h-full animate-pulse rounded-xl bg-white/[0.025] motion-reduce:animate-none"
               aria-hidden="true"
             />
+          ) : noMonthlyData ? (
+            <EmptyState message={t("no-data")} />
           ) : (
             <BarChart data={monthlyData || {}} name={t("monthly")} />
           )}
