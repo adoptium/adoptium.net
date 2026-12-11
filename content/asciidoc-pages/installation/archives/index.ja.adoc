@@ -35,7 +35,7 @@ certutil -hashfile <downloaded_file>.zip SHA256
 TIP: チェックサムファイルは link:/temurin/releases[リリースページ]のすべてのバイナリの横に用意されています。また、link:https://api.adoptium.net/q/swagger-ui/[Adoptium API] を通じてダウンロードを検証することもできます。
 
 SHA-256 チェックサムに加えて、すべてのバイナリに GPG 署名を提供しています。
-Adoptium 公開鍵を使用してダウンロードの信頼性を検証する方法については、link:/docs/gpg-verification[GPG 署名の検証]をご覧ください。
+Adoptium 公開鍵を使用してダウンロードの信頼性を検証する方法については、link:/installation/gpg-verification[GPG 署名の検証]をご覧ください。
 
 == Linux
 

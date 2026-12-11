@@ -43,7 +43,7 @@ link:/temurin/releases[Release-Seite] verfügbar. Sie können Downloads auch üb
 die link:https://api.adoptium.net/q/swagger-ui/[Adoptium API] verifizieren.
 
 Zusätzlich zu SHA-256-Prüfsummen stellen wir GPG-Signaturen für alle Binärdateien
-bereit. Siehe link:/docs/gpg-verification[GPG-Signaturen verifizieren] für
+bereit. Siehe link:/installation/gpg-verification[GPG-Signaturen verifizieren] für
 Anweisungen zur Überprüfung der Authentizität Ihrer Downloads mit dem
 öffentlichen Adoptium-Schlüssel.
 
