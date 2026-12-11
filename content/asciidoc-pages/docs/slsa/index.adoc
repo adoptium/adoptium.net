@@ -20,11 +20,10 @@ This level means that Adoptium's build process is fully scripted and automated, 
 Build - https://slsa.dev/spec/v0.1/requirements#scripted-build[Scripted build^]::
 +
 All steps for producing Eclipse Temurin are defined by version-controlled
-https://github.com/adoptium/ci-jenkins-pipelines[Jenkins pipelines^] that invoke build scripts stored in the 
+https://github.com/adoptium/ci-jenkins-pipelines[Jenkins pipelines^] that invoke build scripts stored in the
 https://github.com/adoptium/temurin-build[adoptium/temurin-build^]
-repository. The pipeines and build scripts are available for anyone to view and verify, and
-https://ci.adoptium.net/[the Jenkins system^]
-runs are open to scrutiny. Documentation for using the build scripts is available in the build repository's
+repository. The pipelines and build scripts are publicly available for anyone to view and verify, while the
+https://ci.adoptium.net/[Jenkins build service^] itself is a managed system operated by the project, with access restricted to authorised project members. Documentation for using the build scripts is available in the build repository's
 https://github.com/adoptium/temurin-build#readme[readme file^].
 
 Provenence - https://slsa.dev/spec/v0.1/requirements#available[Available^]::
