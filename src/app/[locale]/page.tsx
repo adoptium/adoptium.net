@@ -19,7 +19,10 @@ export default async function HomePage() {
   const latestLTS = availableReleases.most_recent_lts ?? 25;
   return (
     <div className="bg-[#14003c]">
-      <HeroSection latestLTS={latestLTS} />
+      <HeroSection
+        latestLTS={latestLTS}
+        totalDownloads={total_downloads}
+      />
       <DownloadCounter total={total_downloads} />
       <BentoGrid />
       <WGProjects />
