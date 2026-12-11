@@ -173,12 +173,22 @@ export async function getNewsPageData({
   if (author) {
     const normalizedAuthor = author.toLowerCase().replace(/\s+/g, "");
 
+    // Author pages link by author id (e.g. "sxa"), while posts store the
+    // resolved display name (e.g. "Stewart X Addison"). Resolve the id to
+    // its display name so filtering matches both forms.
+    const authorDisplayName = getFormattedAuthorData(author)?.name;
+    const normalizedDisplayName = authorDisplayName
+      ?.toLowerCase()
+      .replace(/\s+/g, "");
+
     blogs = blogs.filter((post) => {
       const postAuthor = post.metadata.author
         ?.toLowerCase()
         .replace(/\s+/g, "");
 
-      return postAuthor === normalizedAuthor;
+      return (
+        postAuthor === normalizedAuthor || postAuthor === normalizedDisplayName
+      );
     });
   }
 
