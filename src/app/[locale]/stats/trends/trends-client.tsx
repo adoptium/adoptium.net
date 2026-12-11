@@ -525,6 +525,11 @@ const DownloadTrendsPage: React.FC = () => {
             />
           )}
         </div>
+        {!loading && (
+          <p className="mt-2 text-xs leading-relaxed text-grey">
+            {t("chart-hint")}
+          </p>
+        )}
         <fieldset disabled={loading} className="mt-6 grid min-w-0 gap-4">
           <FiltersBox
             argsObj={args}

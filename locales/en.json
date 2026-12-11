@@ -541,6 +541,7 @@
       "monthly-label": "Monthly",
       "total-label": "Total",
       "docker-note": "JDK version filters do not include results from the Official Docker repository.",
+      "chart-hint": "Tip: click a legend item to show or hide a series, and drag across the chart to zoom in on a date range.",
       "by-source": "Downloads by source",
       "drilldown": "Explore downloads by release",
       "platform-title": "Downloads by platform",

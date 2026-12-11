@@ -22,6 +22,18 @@ const LineChart: React.FC<LineChartProps> = ({ series, categories, name }) => {
       type: "line",
       backgroundColor: "transparent",
       style: { fontFamily: "inherit" },
+      // Let visitors drag a region on the x axis to zoom into it, then
+      // pan inside the zoomed range until the reset button is used.
+      zoomType: "x",
+      panning: { enabled: true, type: "x" },
+    },
+    resetZoomButton: {
+      theme: {
+        fill: "#2c225a",
+        stroke: "#6ba4e7",
+        style: { color: "#fff", fontWeight: "bold" },
+        states: { hover: { fill: "#6ba4e7", style: { color: "#fff" } } },
+      },
     },
     title: {
       text: name,
@@ -34,6 +46,7 @@ const LineChart: React.FC<LineChartProps> = ({ series, categories, name }) => {
     },
     xAxis: {
       categories,
+      crosshair: true,
       labels: {
         style: { color: "#fff", fontWeight: "bold", fontSize: "1rem" },
       },
@@ -49,6 +62,13 @@ const LineChart: React.FC<LineChartProps> = ({ series, categories, name }) => {
         style: { color: "#fff", fontWeight: "bold", fontSize: "1rem" },
       },
       gridLineColor: "rgba(255,255,255,0.1)",
+    },
+    // Style the legend so the (already click-to-toggle) series names are
+    // readable on the dark background instead of using default dark text.
+    legend: {
+      enabled: series.length > 1,
+      itemStyle: { color: "#fff", fontWeight: "bold" },
+      itemHoverStyle: { color: "#6ba4e7" },
     },
     accessibility: { enabled: false },
     tooltip: {
