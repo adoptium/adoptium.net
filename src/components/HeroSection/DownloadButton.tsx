@@ -4,7 +4,7 @@
 import React, { useMemo, useSyncExternalStore } from "react";
 import { Link } from "@/i18n/navigation";
 import { sendDownloadEvent } from "@/utils/gtag";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { detectOS, UserOS } from "@/utils/detectOS";
 import { useFetchLatestForOS } from "@/hooks";
 import OSIcon from "./OSIcon";
@@ -15,10 +15,16 @@ const getServerOS = () => UserOS.UNKNOWN;
 
 interface DownloadButtonProps {
   latestLTS: number;
+  totalDownloads?: number;
 }
 
-const DownloadButton: React.FC<DownloadButtonProps> = ({ latestLTS }) => {
+const DownloadButton: React.FC<DownloadButtonProps> = ({
+  latestLTS,
+  totalDownloads,
+}) => {
   const t = useTranslations("HomePage");
+  const tCounter = useTranslations("DownloadCounter");
+  const locale = useLocale();
   const userOS = useSyncExternalStore(subscribe, detectOS, getServerOS);
   const { name, apiName, arch } = useMemo(() => {
     let arch = "x64";
@@ -90,6 +96,20 @@ const DownloadButton: React.FC<DownloadButtonProps> = ({ latestLTS }) => {
         </span>
         <FiDownload className="shrink-0" size={20} aria-hidden="true" />
       </Link>
+      {typeof totalDownloads === "number" && totalDownloads > 0 && (
+        <Link
+          href="/stats/download"
+          className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-grey transition-colors hover:border-pink/30 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink"
+        >
+          <FiDownload className="h-3.5 w-3.5 text-pink" aria-hidden="true" />
+          <span>
+            <span className="font-semibold text-white">
+              {totalDownloads.toLocaleString(locale)}
+            </span>{" "}
+            {tCounter("total-download-docker-pulls-ever")}
+          </span>
+        </Link>
+      )}
       <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-grey">
         <span className="font-mono">
           {`JDK ${latestLTS} LTS${name ? ` / ${name} / ${arch}` : ""}`}

@@ -298,6 +298,46 @@ exports[`Index page > renders correctly 1`] = `
                     />
                   </svg>
                 </a>
+                <a
+                  class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-grey transition-colors hover:border-pink/30 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink"
+                  href="/stats/download"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="h-3.5 w-3.5 text-pink"
+                    fill="none"
+                    height="1em"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                    />
+                    <polyline
+                      points="7 10 12 15 17 10"
+                    />
+                    <line
+                      x1="12"
+                      x2="12"
+                      y1="15"
+                      y2="3"
+                    />
+                  </svg>
+                  <span>
+                    <span
+                      class="font-semibold text-white"
+                    >
+                      1,000,000,000
+                    </span>
+                     
+                    Text
+                  </span>
+                </a>
                 <div
                   class="flex flex-wrap items-center justify-between gap-3 text-xs text-grey"
                 >

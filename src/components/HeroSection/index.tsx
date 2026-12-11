@@ -15,9 +15,10 @@ const temurinFacts = [
 
 interface HeroSectionProps {
   latestLTS: number;
+  totalDownloads?: number;
 }
 
-const HeroSection = ({ latestLTS }: HeroSectionProps) => {
+const HeroSection = ({ latestLTS, totalDownloads }: HeroSectionProps) => {
   const tFeatures = useTranslations("TemurinFeatures");
   const tPower = useTranslations("PowerOfTemurin");
   const tDocs = useTranslations("DocsPage");
@@ -118,7 +119,10 @@ const HeroSection = ({ latestLTS }: HeroSectionProps) => {
                 </div>
               </div>
               <div className="px-6 py-4">
-                <DownloadButton latestLTS={latestLTS} />
+                <DownloadButton
+                  latestLTS={latestLTS}
+                  totalDownloads={totalDownloads}
+                />
               </div>
             </div>
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-grey">
