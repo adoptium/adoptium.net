@@ -168,6 +168,17 @@ export const currentBanners: BannerProps[] = [
     releaseBanner: true,
   },
   {
+    title: "February 2027 CSPU Binaries - In Progress",
+    description:
+      "We are creating the February 2027 CSPU binaries for Eclipse Temurin",
+    cta: "View Progress by Platform",
+    ctaLink:
+      "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
+    startDate: "2027-02-16T00:00:00Z",
+    endDate: "2027-02-28T23:59:59Z",
+    releaseBanner: true,
+  },
+  {
     title: "March 2027 Feature Release Binaries - In Progress",
     description:
       "We are creating the March 2027 feature release binaries for Eclipse Temurin",
@@ -190,6 +201,28 @@ export const currentBanners: BannerProps[] = [
     releaseBanner: true,
   },
   {
+    title: "May 2027 CSPU Binaries - In Progress",
+    description:
+      "We are creating the May 2027 CSPU binaries for Eclipse Temurin",
+    cta: "View Progress by Platform",
+    ctaLink:
+      "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
+    startDate: "2027-05-18T00:00:00Z",
+    endDate: "2027-05-31T23:59:59Z",
+    releaseBanner: true,
+  },
+  {
+    title: "June 2027 CSPU Binaries - In Progress",
+    description:
+      "We are creating the June 2027 CSPU binaries for Eclipse Temurin",
+    cta: "View Progress by Platform",
+    ctaLink:
+      "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
+    startDate: "2027-06-15T00:00:00Z",
+    endDate: "2027-06-30T23:59:59Z",
+    releaseBanner: true,
+  },
+  {
     title: "July 2027 PSU Binaries - In Progress",
     description:
       "We are creating the July 2027 PSU binaries for Eclipse Temurin",
@@ -198,6 +231,17 @@ export const currentBanners: BannerProps[] = [
       "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
     startDate: "2027-07-20T00:00:00Z",
     endDate: "2027-08-03T23:59:59Z",
+    releaseBanner: true,
+  },
+  {
+    title: "August 2027 CSPU Binaries - In Progress",
+    description:
+      "We are creating the August 2027 CSPU binaries for Eclipse Temurin",
+    cta: "View Progress by Platform",
+    ctaLink:
+      "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
+    startDate: "2027-08-17T00:00:00Z",
+    endDate: "2027-08-31T23:59:59Z",
     releaseBanner: true,
   },
   {
@@ -220,6 +264,28 @@ export const currentBanners: BannerProps[] = [
       "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
     startDate: "2027-10-19T00:00:00Z",
     endDate: "2027-11-02T23:59:59Z",
+    releaseBanner: true,
+  },
+  {
+    title: "November 2027 CSPU Binaries - In Progress",
+    description:
+      "We are creating the November 2027 CSPU binaries for Eclipse Temurin",
+    cta: "View Progress by Platform",
+    ctaLink:
+      "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
+    startDate: "2027-11-16T00:00:00Z",
+    endDate: "2027-11-30T23:59:59Z",
+    releaseBanner: true,
+  },
+  {
+    title: "December 2027 CSPU Binaries - In Progress",
+    description:
+      "We are creating the December 2027 CSPU binaries for Eclipse Temurin",
+    cta: "View Progress by Platform",
+    ctaLink:
+      "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
+    startDate: "2027-12-21T00:00:00Z",
+    endDate: "2027-12-31T23:59:59Z",
     releaseBanner: true,
   },
 ];
