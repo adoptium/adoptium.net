@@ -175,7 +175,7 @@ export const currentBanners: BannerProps[] = [
     ctaLink:
       "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
     startDate: "2027-02-16T00:00:00Z",
-    endDate: "2027-02-28T23:59:59Z",
+    endDate: "2027-03-02T23:59:59Z",
     releaseBanner: true,
   },
   {
@@ -208,7 +208,7 @@ export const currentBanners: BannerProps[] = [
     ctaLink:
       "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
     startDate: "2027-05-18T00:00:00Z",
-    endDate: "2027-05-31T23:59:59Z",
+    endDate: "2027-06-01T23:59:59Z",
     releaseBanner: true,
   },
   {
@@ -219,7 +219,7 @@ export const currentBanners: BannerProps[] = [
     ctaLink:
       "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
     startDate: "2027-06-15T00:00:00Z",
-    endDate: "2027-06-30T23:59:59Z",
+    endDate: "2027-06-29T23:59:59Z",
     releaseBanner: true,
   },
   {
@@ -285,7 +285,7 @@ export const currentBanners: BannerProps[] = [
     ctaLink:
       "https://github.com/adoptium/temurin/issues?q=is%3Aissue%20state%3Aopen%20Release%20Status%20in%3Atitle",
     startDate: "2027-12-21T00:00:00Z",
-    endDate: "2027-12-31T23:59:59Z",
+    endDate: "2028-01-04T23:59:59Z",
     releaseBanner: true,
   },
 ];
