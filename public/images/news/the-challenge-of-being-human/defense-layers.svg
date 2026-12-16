@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Layers of defense between contributions and committers</title>
+  <desc id="d">Incoming contributions pass through an AI policy, automated workflows, community norms and two-person reviews before reaching committers.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a3f5c"/>
+    </marker>
+  </defs>
+  <rect width="800" height="380" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#14002b">Setting up "just the right amount"</text>
+
+  <rect x="20" y="130" width="130" height="110" rx="10" fill="#f3eefb" stroke="#4a3f5c" stroke-width="2"/>
+  <text x="85" y="175" text-anchor="middle" font-size="16" font-weight="bold" fill="#14002b">Incoming</text>
+  <text x="85" y="196" text-anchor="middle" font-size="16" font-weight="bold" fill="#14002b">contributions</text>
+  <text x="85" y="220" text-anchor="middle" font-size="12" fill="#4a3f5c">people, bots, agents</text>
+
+  <line x1="150" y1="185" x2="188" y2="185" stroke="#4a3f5c" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="190" y="100" width="130" height="170" rx="10" fill="#fff4e0" stroke="#d68910" stroke-width="2"/>
+  <text x="255" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#7e5109">AI policy</text>
+  <text x="255" y="155" text-anchor="middle" font-size="12" fill="#3b2a08">README.md for people</text>
+  <text x="255" y="173" text-anchor="middle" font-size="12" fill="#3b2a08">Agents.md for agents</text>
+  <text x="255" y="198" text-anchor="middle" font-size="12" fill="#3b2a08">Set expectations,</text>
+  <text x="255" y="216" text-anchor="middle" font-size="12" fill="#3b2a08">"be kind, rewind"</text>
+
+  <line x1="320" y1="185" x2="338" y2="185" stroke="#4a3f5c" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="340" y="100" width="130" height="170" rx="10" fill="#e8f1fb" stroke="#2874a6" stroke-width="2"/>
+  <text x="405" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#1b4f72">Automation</text>
+  <text x="405" y="160" text-anchor="middle" font-size="12" fill="#0b2a40">GitHub workflows</text>
+  <text x="405" y="182" text-anchor="middle" font-size="12" fill="#0b2a40">Otterdog config</text>
+  <text x="405" y="210" text-anchor="middle" font-size="12" fill="#0b2a40">Defense against</text>
+  <text x="405" y="228" text-anchor="middle" font-size="12" fill="#0b2a40">bad actors and bots</text>
+
+  <line x1="470" y1="185" x2="488" y2="185" stroke="#4a3f5c" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="490" y="100" width="130" height="170" rx="10" fill="#eaf6ee" stroke="#1e8449" stroke-width="2"/>
+  <text x="555" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#14532d">Human review</text>
+  <text x="555" y="160" text-anchor="middle" font-size="12" fill="#14301f">2-person reviews</text>
+  <text x="555" y="182" text-anchor="middle" font-size="12" fill="#14301f">Community calls</text>
+  <text x="555" y="210" text-anchor="middle" font-size="12" fill="#14301f">Say no to slop,</text>
+  <text x="555" y="228" text-anchor="middle" font-size="12" fill="#14301f">close PRs as needed</text>
+
+  <line x1="620" y1="185" x2="648" y2="185" stroke="#4a3f5c" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="650" y="130" width="130" height="110" rx="10" fill="#f3eefb" stroke="#4a3f5c" stroke-width="2"/>
+  <text x="715" y="175" text-anchor="middle" font-size="16" font-weight="bold" fill="#14002b">Committers</text>
+  <text x="715" y="200" text-anchor="middle" font-size="12" fill="#4a3f5c">a manageable,</text>
+  <text x="715" y="218" text-anchor="middle" font-size="12" fill="#4a3f5c">reviewable load</text>
+
+  <text x="400" y="330" text-anchor="middle" font-size="14" font-style="italic" fill="#4a3f5c">Better, not more: filter volume before it reaches the people who carry the burden.</text>
+</svg>

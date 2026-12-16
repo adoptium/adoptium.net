@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Contributions: too much versus just the right amount</title>
+  <desc id="d">Two columns comparing contributions that overwhelm committers with contributions that are just the right amount.</desc>
+  <rect width="800" height="420" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#14002b">The Goldilocks principle for contributions</text>
+
+  <rect x="30" y="60" width="350" height="330" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+  <text x="205" y="95" text-anchor="middle" font-size="19" font-weight="bold" fill="#c0392b">Too much</text>
+  <g font-size="17" fill="#3b1a16">
+    <text x="60" y="140">&#10007;  Too large</text>
+    <text x="60" y="180">&#10007;  Low quality</text>
+    <text x="60" y="220">&#10007;  Lack of context</text>
+    <text x="60" y="260">&#10007;  Too many</text>
+    <text x="60" y="300">&#10007;  Too fast</text>
+  </g>
+  <text x="205" y="360" text-anchor="middle" font-size="14" font-style="italic" fill="#7b241c">"Review my PR, I created it 2 minutes ago"</text>
+
+  <rect x="420" y="60" width="350" height="330" rx="10" fill="#eaf6ee" stroke="#1e8449" stroke-width="2"/>
+  <text x="595" y="95" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e8449">Just the right amount</text>
+  <g font-size="17" fill="#14301f">
+    <text x="450" y="135">&#10003;  Small-ish, added in increments</text>
+    <text x="450" y="172">&#10003;  Good quality, with tests</text>
+    <text x="450" y="209">&#10003;  Discussed first</text>
+    <text x="450" y="246">&#10003;  Needed</text>
+    <text x="450" y="283">&#10003;  Manageable and reviewable</text>
+    <text x="450" y="320">&#10003;  Evenly spread across reviewers</text>
+  </g>
+</svg>
