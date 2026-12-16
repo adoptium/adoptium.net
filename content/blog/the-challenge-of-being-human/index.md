@@ -9,7 +9,7 @@ tags:
   - AI
 ---
 
-*"I think, therefore I am."* If you doubt and question, it is proof you exist. That is a useful starting point for this post, which is based on the talk "The Challenge of Being Human in the Age of AI" given during OCX Webinar Week. It covers the growing burden on open-source committers in the age of AI, and what the Adoptium project is doing, and will need to do, to address it.
+_"I think, therefore I am."_ If you doubt and question, it is proof you exist. That is a useful starting point for this post, which is based on the talk "The Challenge of Being Human in the Age of AI" given during OCX Webinar Week. It covers the growing burden on open-source committers in the age of AI, and what the Adoptium project is doing, and will need to do, to address it.
 
 You can watch the [recorded presentation on YouTube](https://youtu.be/JA2lwui-rAk?t=254).
 
@@ -111,14 +111,14 @@ One data point from Adoptium comes from the security team, which receives vulner
 What does "just the right amount" look like for contributors?
 
 - **Defense against bad actors and bots.** Two-person reviews, community calls, and automation such as GitHub workflows and [Otterdog](https://github.com/eclipse-csi/otterdog) configuration.
-- **Good actors practicing "be kind, rewind".** Think about the person who has to review your work before you submit it.  Check that the activity you are doing adds value and doesn't burden the next person.
+- **Good actors practicing "be kind, rewind".** Think about the person who has to review your work before you submit it. Check that the activity you are doing adds value and doesn't burden the next person.
 - **Clear expectations.** The Adoptium PMC must set expectations and document the projects contribution guidelines and an AI policy: a README.md for people, and an Agents.md for agents.
 
 ![Incoming contributions pass through an AI policy, automated workflows, and human review before reaching committers](/images/news/the-challenge-of-being-human/defense-layers.svg)
 
 ### Committers: "I feel like I am maintaining, am I maintaining?"
 
-The title of this section borrows from Cam Brady, played by Will Ferrell in the movie *The Campaign* ([clip](https://youtu.be/3Qkby-HDqhk?t=59)). Many maintainers know the feeling. Committers are often:
+The title of this section borrows from Cam Brady, played by Will Ferrell in the movie _The Campaign_ ([clip](https://youtu.be/3Qkby-HDqhk?t=59)). Many maintainers know the feeling. Committers are often:
 
 - Too few
 - Overburdened
