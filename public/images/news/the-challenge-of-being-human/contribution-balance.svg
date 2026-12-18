@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">The imbalance between AI-assisted contributions and committer capacity</title>
+  <desc id="d">A balance scale tipped toward a heavy pile of AI-assisted contributions on the left, with a small group of committers on the right.</desc>
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#14002b">Contribution volume is outgrowing committer capacity</text>
+
+  <!-- stand -->
+  <polygon points="400,330 360,370 440,370" fill="#4a3f5c"/>
+  <rect x="394" y="150" width="12" height="190" fill="#4a3f5c"/>
+  <!-- beam tilted toward the left -->
+  <line x1="170" y1="215" x2="630" y2="125" stroke="#4a3f5c" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="170" r="14" fill="#ff1364"/>
+
+  <!-- left pan (heavy) -->
+  <line x1="170" y1="215" x2="110" y2="262" stroke="#4a3f5c" stroke-width="3"/>
+  <line x1="170" y1="215" x2="230" y2="262" stroke="#4a3f5c" stroke-width="3"/>
+  <path d="M90 262 H250 Q240 292 170 292 Q100 292 90 262 Z" fill="#4a3f5c"/>
+  <g fill="#c0392b" stroke="#7b241c" stroke-width="1.5">
+    <rect x="102" y="230" width="42" height="32" rx="3"/>
+    <rect x="148" y="224" width="42" height="38" rx="3"/>
+    <rect x="194" y="232" width="42" height="30" rx="3"/>
+    <rect x="124" y="198" width="42" height="32" rx="3"/>
+    <rect x="172" y="190" width="42" height="34" rx="3"/>
+  </g>
+  <text x="170" y="322" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">Contributions</text>
+  <text x="170" y="342" text-anchor="middle" font-size="13" fill="#3b1a16">too large, too many, too fast</text>
+
+  <!-- right pan (light) -->
+  <line x1="630" y1="125" x2="580" y2="170" stroke="#4a3f5c" stroke-width="3"/>
+  <line x1="630" y1="125" x2="680" y2="170" stroke="#4a3f5c" stroke-width="3"/>
+  <path d="M560 170 H700 Q692 196 630 196 Q568 196 560 170 Z" fill="#4a3f5c"/>
+  <g fill="#1e8449" stroke="#14532d" stroke-width="1.5">
+    <circle cx="608" cy="158" r="10"/>
+    <circle cx="630" cy="158" r="10"/>
+    <circle cx="652" cy="158" r="10"/>
+  </g>
+  <text x="630" y="226" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e8449">Committers</text>
+  <text x="630" y="246" text-anchor="middle" font-size="13" fill="#14301f">too few, overburdened, tired</text>
+</svg>
