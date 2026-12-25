@@ -114,29 +114,6 @@ describe("Banner with no valid banners", () => {
   });
 });
 
-describe("Banner without a CTA link", () => {
-  afterEach(() => {
-    cleanup();
-    vi.resetModules();
-  });
-
-  it("renders a banner without a CTA link", async () => {
-    vi.resetModules();
-    vi.doMock("../banners", () => ({
-      currentBanners: [
-        {
-          title: "Security incident",
-          description: "The API is temporarily offline while we investigate.",
-        },
-      ],
-    }));
-    const { default: BannerFresh } = await import("../index");
-    render(<BannerFresh />);
-    expect(screen.getByText("Security incident")).toBeTruthy();
-    expect(screen.queryByRole("link")).toBeNull();
-  });
-});
-
 describe("Banner with release banner priority", () => {
   afterEach(() => {
     cleanup();

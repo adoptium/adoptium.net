@@ -23,9 +23,9 @@ export type BannerProps = {
 // -------------------------------------------------------
 export const currentBanners: BannerProps[] = [
   {
-    title: "Adoptium Security Incident",
+    title: "Adoptium Security Incident Update",
     description:
-      "We are investigating a security incident affecting our build and release infrastructure. Affected secrets have been rotated, and the Adoptium API is temporarily offline as a precaution while we verify system integrity.",
+      "Following a short precautionary outage, the Adoptium API has been restored. We continue investigating the security incident affecting our build and release infrastructure and verifying system integrity; affected secrets have been rotated.",
     startDate: "2026-12-24T00:00:00Z",
   },
   {
